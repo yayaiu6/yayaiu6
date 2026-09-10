@@ -4,7 +4,7 @@
 
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGgxMmNiZmh4OGJoajE1ZTlxeHEydWh1Nm5zd3A0ODJwZjZqbHNvdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HBDT4QSTpveU/giphy.gif" width="300" alt="New GIF" />
+  <img src="cat.gif" width="300" alt="New GIF" />
 </div>
 
 
